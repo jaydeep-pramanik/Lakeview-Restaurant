@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+  <title>Reservations | The Lakeview Restaurant</title>
+  <meta name="description"
+    content="Book your table at The Lakeview Restaurant for an unforgettable lakeside dining experience in Bardoli." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://lakeviewrestaurant.org/reservation.html" />
+  <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body data-page="reservation">
+  <div class="loader-wrapper" data-app-loader>
+    <div class="loader-inner">
+      <div class="loader-ring">
+        <svg viewBox="0 0 100 100" class="loader-ring-svg">
+          <circle cx="50" cy="50" r="44" class="loader-ring-track" />
+          <circle cx="50" cy="50" r="44" class="loader-ring-progress" style="stroke-dashoffset: 276.5" />
+        </svg>
+        <span class="loader-monogram">L</span>
+      </div>
+      <div class="loader-text">
+        <span class="loader-title">THE LAKEVIEW</span>
+        <span class="loader-subtitle">Fine Dining &middot; Bardoli</span>
+      </div>
+      <div class="loader-progress-track">
+        <div class="loader-progress-fill" style="width: 0%"></div>
+      </div>
+      <span class="loader-percent">0%</span>
+    </div>
+  </div>
+
+  <div class="scroll-progress"></div>
+
+  <header class="header">
+    <a href="./index.html" class="logo">LAKEVIEW</a>
+    <nav class="nav-links">
+      <a href="./index.html" data-page="home">Home</a>
+      <a href="./about.html" data-page="about">About</a>
+      <a href="./menu.html" data-page="menu">Menu</a>
+      <a href="./gallery.html" data-page="gallery">Gallery</a>
+      <a href="./reservation.html" data-page="reservation">Reservation</a>
+      <a href="./events.html" data-page="events">Events</a>
+      <a href="./reviews.html" data-page="reviews">Reviews</a>
+      <a href="./contact.html" data-page="contact">Contact</a>
+    </nav>
+    <button class="hamburger" aria-label="Toggle menu">&#9776;</button>
+  </header>
+
+  <div class="mobile-menu">
+    <button class="mobile-menu-close" aria-label="Close menu">&#10005;</button>
+    <a href="./index.html" data-page="home">Home</a>
+    <a href="./about.html" data-page="about">About</a>
+    <a href="./menu.html" data-page="menu">Menu</a>
+    <a href="./gallery.html" data-page="gallery">Gallery</a>
+    <a href="./reservation.html" data-page="reservation">Reservation</a>
+    <a href="./events.html" data-page="events">Events</a>
+    <a href="./reviews.html" data-page="reviews">Reviews</a>
+    <a href="./contact.html" data-page="contact">Contact</a>
+  </div>
+
+  <main style="padding-top: 80px; background-color: var(--color-neutral-light); min-height: 100vh;">
+    <section class="section">
+      <div class="container reveal">
+        <span class="section-subtitle">Book Your Table</span>
+        <h1 class="section-title">Reservation</h1>
+
+        <div
+          style="max-width: 700px; margin: 50px auto 0; background-color: var(--color-white); padding: 50px; border-radius: 8px; box-shadow: 0 15px 40px rgba(0,0,0,0.05);">
+          <div data-reservation-success style="display: none; text-align: center; padding: 40px 0;">
+            <div style="font-size: 4rem; color: var(--color-brand-gold); margin-bottom: 20px;">&#10003;</div>
+            <h2 style="margin-bottom: 15px;">Reservation Confirmed</h2>
+            <p style="color: var(--color-text-muted);">Thank you! Your table has been booked successfully. We look
+              forward to serving you.</p>
+            <button class="btn btn-outline" style="margin-top: 30px;" data-reservation-reset>Make Another
+              Booking</button>
+          </div>
+
+          <form data-reservation-form>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+              <div class="form-group">
+                <label class="form-label">Full Name</label>
+                <input name="name" type="text" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Mobile Number</label>
+                <input name="mobile" type="tel" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email (Optional)</label>
+                <input name="email" type="email" class="form-control" />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Date</label>
+                <input name="reservationDate" type="date" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Time</label>
+                <input name="reservationTime" type="time" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Number of Guests</label>
+                <input name="guests" type="number" min="1" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Occasion (Optional)</label>
+                <select name="occasion" class="form-control" defaultValue="">
+                  <option value="">Select an occasion</option>
+                  <option value="birthday">Birthday</option>
+                  <option value="anniversary">Anniversary</option>
+                  <option value="corporate">Corporate</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group" style="margin-top: 10px;">
+              <label class="form-label">Special Requests</label>
+              <textarea name="message" class="form-control" rows="4"></textarea>
+            </div>
+            <p class="form-error" data-reservation-error style="display: none;"></p>
+            <div style="text-align: center; margin-top: 30px;">
+              <button type="submit" class="btn btn-primary" style="width: 100%;" data-reservation-submit>Confirm
+                Booking</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4 class="footer-logo">The Lakeview</h4>
+        <p>Premium lakeside fine dining in Bardoli, Gujarat. Experience luxury, taste, and serenity.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">&#xf09a;</a>
+          <a href="#" aria-label="Instagram">&#9737;</a>
+          <a href="#" aria-label="Twitter">&#128038;</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Lake View Point, Near Avadh Lake City</p>
+        <p>Baben Road, Bardoli, Gujarat</p>
+        <p>+91 99098 33200</p>
+        <p>enquiry@lakeviewrestaurant.org</p>
+      </div>
+      <div class="footer-col">
+        <h4>Hours</h4>
+        <p>Monday - Sunday</p>
+        <p>11:00 AM - 11:00 PM</p>
+      </div>
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <p>Subscribe for exclusive offers, new menu launches, and event invites.</p>
+        <form class="newsletter-form" data-newsletter-form>
+          <input name="email" type="email" required placeholder="Your email address" />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+          <p class="newsletter-error" data-newsletter-error style="display: none;"></p>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; <span data-current-year></span> The Lakeview Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">&#8593;</button>
+  <a href="https://wa.me/919909833200" target="_blank" rel="noreferrer" class="whatsapp-float"
+    aria-label="WhatsApp">&#9990;</a>
+
+  <script src="./js/script.js"></script>
+  <script src="./js/reservation.js"></script>
+</body>
+
+</html>

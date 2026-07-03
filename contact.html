@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>Contact Us | The Lakeview Restaurant</title>
+    <meta name="description" content="Get in touch with The Lakeview Restaurant — visit us, call, or send a message for reservations and enquiries." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://lakeviewrestaurant.org/contact.html" />
+    <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body data-page="contact">
+    <div class="loader-wrapper" data-app-loader>
+      <div class="loader-inner">
+        <div class="loader-ring">
+          <svg viewBox="0 0 100 100" class="loader-ring-svg">
+            <circle cx="50" cy="50" r="44" class="loader-ring-track" />
+            <circle cx="50" cy="50" r="44" class="loader-ring-progress" style="stroke-dashoffset: 276.5" />
+          </svg>
+          <span class="loader-monogram">L</span>
+        </div>
+        <div class="loader-text">
+          <span class="loader-title">THE LAKEVIEW</span>
+          <span class="loader-subtitle">Fine Dining &middot; Bardoli</span>
+        </div>
+        <div class="loader-progress-track">
+          <div class="loader-progress-fill" style="width: 0%"></div>
+        </div>
+        <span class="loader-percent">0%</span>
+      </div>
+    </div>
+
+    <div class="scroll-progress"></div>
+
+    <header class="header">
+      <a href="./index.html" class="logo">LAKEVIEW</a>
+      <nav class="nav-links">
+        <a href="./index.html" data-page="home">Home</a>
+        <a href="./about.html" data-page="about">About</a>
+        <a href="./menu.html" data-page="menu">Menu</a>
+        <a href="./gallery.html" data-page="gallery">Gallery</a>
+        <a href="./reservation.html" data-page="reservation">Reservation</a>
+        <a href="./events.html" data-page="events">Events</a>
+        <a href="./reviews.html" data-page="reviews">Reviews</a>
+        <a href="./contact.html" data-page="contact">Contact</a>
+      </nav>
+      <button class="hamburger" aria-label="Toggle menu">&#9776;</button>
+    </header>
+
+    <div class="mobile-menu">
+      <button class="mobile-menu-close" aria-label="Close menu">&#10005;</button>
+      <a href="./index.html" data-page="home">Home</a>
+      <a href="./about.html" data-page="about">About</a>
+      <a href="./menu.html" data-page="menu">Menu</a>
+      <a href="./gallery.html" data-page="gallery">Gallery</a>
+      <a href="./reservation.html" data-page="reservation">Reservation</a>
+      <a href="./events.html" data-page="events">Events</a>
+      <a href="./reviews.html" data-page="reviews">Reviews</a>
+      <a href="./contact.html" data-page="contact">Contact</a>
+    </div>
+
+    <main style="padding-top: 80px; background-color: var(--color-white); min-height: 100vh;">
+      <section class="section">
+        <div class="container reveal">
+          <span class="section-subtitle">Get in Touch</span>
+          <h1 class="section-title">Contact Us</h1>
+
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 60px; margin-top: 50px;">
+            <div>
+              <h3 style="font-size: 1.5rem; margin-bottom: 20px;">Location &amp; Hours</h3>
+              <div style="margin-bottom: 30px; color: var(--color-text-muted);">
+                <p>Lake View Point, Near Avadh Lake City</p>
+                <p>Baben Road, Bardoli, Gujarat 394601</p>
+              </div>
+              <div style="margin-bottom: 30px; color: var(--color-text-muted);">
+                <p><strong>Phone:</strong> +91 99098 33200</p>
+                <p><strong>Email:</strong> enquiry@lakeviewrestaurant.org</p>
+              </div>
+              <div style="color: var(--color-text-muted); margin-bottom: 30px;">
+                <p><strong>Opening Hours:</strong></p>
+                <p>Monday - Sunday</p>
+                <p>11:00 AM &ndash; 11:00 PM</p>
+              </div>
+              <div style="width: 100%; height: 250px; background-color: #eee; border-radius: 8px; overflow: hidden;">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3721.261907722607!2d73.1118182760002!3d21.14197998388487!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be059f131a2964b%3A0xc3b836dc22699895!2sLake%20View%20Restaurant!5e0!3m2!1sen!2sin!4v1709664531478!5m2!1sen!2sin"
+                  width="100%"
+                  height="100%"
+                  style="border: 0;"
+                  allowfullscreen
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </div>
+
+            <div style="background-color: var(--color-neutral-light); padding: 40px; border-radius: 8px;">
+              <h3 style="font-size: 1.5rem; margin-bottom: 20px;">Send a Message</h3>
+
+              <div data-contact-success style="display: none; padding: 20px 0; color: var(--color-brand-green); font-weight: bold;">
+                Thank you! Your message has been sent successfully. We will get back to you shortly.
+              </div>
+
+              <form data-contact-form>
+                <div class="form-group">
+                  <label class="form-label">Name</label>
+                  <input name="name" type="text" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Email</label>
+                  <input name="email" type="email" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Phone</label>
+                  <input name="phone" type="tel" class="form-control" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Message</label>
+                  <textarea name="message" class="form-control" rows="4" required></textarea>
+                </div>
+                <p class="form-error" data-contact-error style="display: none;"></p>
+                <button type="submit" class="btn btn-primary" style="width: 100%;" data-contact-submit>Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h4 class="footer-logo">The Lakeview</h4>
+          <p>Premium lakeside fine dining in Bardoli, Gujarat. Experience luxury, taste, and serenity.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">&#xf09a;</a>
+            <a href="#" aria-label="Instagram">&#9737;</a>
+            <a href="#" aria-label="Twitter">&#128038;</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p>Lake View Point, Near Avadh Lake City</p>
+          <p>Baben Road, Bardoli, Gujarat</p>
+          <p>+91 99098 33200</p>
+          <p>enquiry@lakeviewrestaurant.org</p>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <p>Monday - Sunday</p>
+          <p>11:00 AM - 11:00 PM</p>
+        </div>
+        <div class="footer-col">
+          <h4>Stay Updated</h4>
+          <p>Subscribe for exclusive offers, new menu launches, and event invites.</p>
+          <form class="newsletter-form" data-newsletter-form>
+            <input name="email" type="email" required placeholder="Your email address" />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+            <p class="newsletter-error" data-newsletter-error style="display: none;"></p>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year></span> The Lakeview Restaurant. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <button class="back-to-top" aria-label="Back to top">&#8593;</button>
+    <a href="https://wa.me/919909833200" target="_blank" rel="noreferrer" class="whatsapp-float" aria-label="WhatsApp">&#9990;</a>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/contact.js"></script>
+  </body>
+</html>
